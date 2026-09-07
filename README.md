@@ -225,6 +225,21 @@ I enjoy solving real-world engineering problems through distributed systems, eve
 # Professional Experience
 
 ## Backend Developer Intern
+
+### PearlThoughts
+
+**Jul 2026 – Aug 2026**
+
+* Developed backend APIs and application features using NestJS, TypeScript, PostgreSQL, Redis, and TypeORM.
+* Worked on backend development, database integration, and application feature implementation.
+* Tested 5–6 pull requests per cycle through functional, regression, UI, and API testing.
+* Identified, documented, and verified fixes for reported bugs using Jira, Git, and GitHub.
+
+**Skills:** `NestJS` `TypeScript` `PostgreSQL` `Redis` `TypeORM` `Docker` `Git` `GitHub` `Jira` `API Testing`
+
+---
+
+## Backend Developer Intern
 ### Visiomatix Media Pvt. Ltd.
 **May 2026 – Jun 2026**
 
