@@ -34,9 +34,9 @@
 
 # About Me
 
-Backend & AI Engineer focused on building scalable production systems, intelligent applications, and cloud-native architectures.
+Backend Engineer focused on building scalable production systems, intelligent applications, and cloud-native architectures.
 
-Experienced in FastAPI, Flask, Node.js,React.js,Express.js,PostgreSQL,SQL, Redis, Docker, AWS, LangChain, LangGraph, RAG pipelines, and modern AI infrastructure.
+Experienced in FastAPI, Flask, Node.js,React.js,Express.js,Nest.js,PostgreSQL,SQL, Redis, Docker, AWS, LangChain, LangGraph, RAG pipelines, and modern AI infrastructure.
 
 I enjoy solving real-world engineering problems through distributed systems, event-driven architectures, AI-powered applications, and production-grade backend development.
 
@@ -68,13 +68,13 @@ I enjoy solving real-world engineering problems through distributed systems, eve
 ## Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,nest"/>
 </p>
 
 ## Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase"/>
 </p>
 
 ## Cloud & DevOps
