@@ -224,11 +224,21 @@ I enjoy solving real-world engineering problems through distributed systems, eve
 
 # Professional Experience
 
-## Backend Developer Intern
+
+## Junior Engineer – GIS (3D LiDAR Annotation) | RMSI
+*Oct 2026 – Present · Dehradun, India*
+
+* Annotate 3D LiDAR point-cloud data for autonomous driving and object-detection training, creating and refining 3D bounding boxes for vehicles and other objects    with accurate dimensions, position, and orientation.
+* Perform consecutive-frame object tracking to maintain annotation consistency across sequences and accurately distinguish ground points from object points.
+* Analyze complex road scenes and perform spatial labeling while following annotation guidelines to ensure high-quality, consistent training data.
+
+**Skills:** GIS, 3D LiDAR, Point Cloud Annotation, 3D Bounding Boxes, Object Detection, Object Tracking, Kognic, Spatial Data Labeling.
+
+## Software Engineer Intern
 
 ### PearlThoughts
 
-**Jul 2026 – Aug 2026**
+**Jul 2026 – Oct 2026**
 
 * Developed backend APIs and application features using NestJS, TypeScript, PostgreSQL, Redis, and TypeORM.
 * Worked on backend development, database integration, and application feature implementation.
