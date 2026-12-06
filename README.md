@@ -225,7 +225,7 @@ I enjoy solving real-world engineering problems through distributed systems, eve
 # Professional Experience
 
 
-## Junior Engineer – GIS (3D LiDAR Annotation) | RMSI
+## Junior Engineer – GIS | RMSI
 *Oct 2026 – Present · Dehradun, India*
 
 * Annotate 3D LiDAR point-cloud data for autonomous driving and object-detection training, creating and refining 3D bounding boxes for vehicles and other objects    with accurate dimensions, position, and orientation.
